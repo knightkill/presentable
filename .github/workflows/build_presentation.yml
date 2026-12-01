@@ -26,6 +26,22 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      # Chai Round diagrams live in the private devhub-chai-round repo; pin them to a tag.
+      - name: Check out Chai Round diagrams
+        uses: actions/checkout@v4
+        with:
+          repository: knightkill/devhub-chai-round
+          ref: deck-v1
+          path: _chai
+          ssh-key: ${{ secrets.CHAI_ROUND_DEPLOY_KEY }}
+          persist-credentials: false
+          sparse-checkout: assets/devhub
+
+      - name: Copy Chai Round diagrams into the deck
+        run: |
+          mkdir -p md/assets/devhub
+          cp _chai/assets/devhub/*.svg md/assets/devhub/
+
       - name: Setup Node.js
         uses: actions/setup-node@v3
         with:
