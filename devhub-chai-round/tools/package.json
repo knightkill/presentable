@@ -1,6 +1,0 @@
-{
-  "name": "chai-round-diagrams",
-  "private": true,
-  "scripts": { "gen": "node gen.js ../../md/assets/devhub" },
-  "dependencies": { "roughjs": "4.6.6" }
-}
