@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Code and Copper: circuit world</title><meta name="claude:search" content="An interactive 3D talk presentation: a low-poly character walks across a giant green circuit-board world, stopping at chips and gadgets where slide cards appear. Press the right arrow, or tap the right side, to walk to the next stop. Dark green board, gold pads, glowing amber traces and LEDs.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- non-blocking: offline, the system fallbacks in style.css are used -->
+<link rel="stylesheet" media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@400;600;700&family=Quicksand:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"./vendor/three/build/three.module.js","three/addons/":"./vendor/three/addons/"}}</script>
+</head><body>
+<div id="stage"></div>
+<div id="hero"><div class="in"><div class="kicker"></div><h1></h1><div class="sub"></div></div></div>
+<div id="card"><div class="kicker"></div><h1></h1><div class="body"></div></div>
+<div id="video"></div>
+<div id="cam"><div id="camStage"><video autoplay playsinline muted></video><svg id="camWires" viewBox="0 0 100 100" preserveAspectRatio="none"></svg><div id="camWireTags"></div><div id="camLabels"></div></div><div id="camMode"></div><div class="badge"><i></i><span>LIVE · ChaiBot, from above</span></div><div class="msg"></div><div id="pingFlow"><div class="pfHead"></div><svg class="pfDiagram" viewBox="0 0 300 112" aria-hidden="true"><g class="wire" data-part="usb"><line x1="150" y1="22" x2="150" y2="44"/></g><g class="wire" data-part="oled"><line x1="115" y1="52" x2="72" y2="32"/></g><g class="wire" data-part="joy"><line x1="115" y1="66" x2="72" y2="88"/></g><g class="wire" data-part="beep"><line x1="185" y1="59" x2="219" y2="59"/><line x1="237" y1="59" x2="250" y2="59"/></g><g class="part" data-part="usb"><rect x="88" y="3" width="124" height="19" rx="4"/><text x="150" y="16">Laptop · USB or Wi-Fi</text></g><g class="part" data-part="c3"><rect x="115" y="44" width="70" height="30" rx="4"/><text x="150" y="63">ESP32-C3</text></g><g class="part" data-part="oled"><rect x="6" y="21" width="66" height="22" rx="4"/><text x="39" y="36">Screen</text></g><g class="part" data-part="joy"><rect x="6" y="77" width="66" height="22" rx="4"/><text x="39" y="92">Joystick</text></g><g class="part" data-part="beep"><circle cx="228" cy="59" r="9"/><text class="small" x="228" y="62">Q1</text><rect x="250" y="48" width="46" height="22" rx="4"/><text x="273" y="63">Beeper</text></g><text class="pin" data-part="usb" x="156" y="37">USB or Wi-Fi</text><text class="pin" data-part="oled" x="98" y="32">SDA 5 · SCL 6</text><text class="pin" data-part="joy" x="96" y="94">X 3 · Y 4 · SW 7</text><text class="pin" data-part="beep" x="202" y="52">pin 10</text></svg><div class="pfCaption"><b></b><span></span></div><div class="pfLive"><ol><li>Claude asks</li><li>Ping beeps</li><li>You pick</li><li>Answer goes back</li></ol><div class="pfQ"></div><div class="pfOpts"></div><div class="pfResult"></div></div></div></div>
+<div id="blank"></div><div id="dip"></div>
+<div id="notes"><div class="nh"></div><div class="nb"></div><div class="nn"></div></div>
+<div id="hud"></div>
+<div id="toast"></div>
+<div id="help"><h2>Keys</h2><table>
+<tr><td>→ &nbsp;Space &nbsp;PageDown</td><td>next stop (walk)</td></tr>
+<tr><td>← &nbsp;PageUp</td><td>previous stop</td></tr>
+<tr><td>Shift + →/←</td><td>next / previous without walking (cut)</td></tr>
+<tr><td>number, then Enter</td><td>jump to that stop</td></tr>
+<tr><td>Home / End</td><td>first / last stop</td></tr>
+<tr><td>F</td><td>fullscreen</td></tr><tr><td>B or .</td><td>blank / unblank</td></tr>
+<tr><td>N</td><td>speaker notes</td></tr><tr><td>Q</td><td>quality: high (bloom, reflections, vignette) / fast (no post-processing)</td></tr>
+<tr><td>P</td><td>fps counter</td></tr>
+<tr><td>V</td><td>cinematic mode: a signal pulse and camera moves instead of the walking character (remembered)</td></tr>
+<tr><td>C / R / M</td><td>live-camera stop: next camera / rotate 180° / mirror</td></tr>
+<tr><td>Z / wheel / drag / Esc</td><td>live-camera stop: zoom 1×→2×→3× at the mouse / zoom at cursor / pan / reset</td></tr>
+<tr><td>→ / ←</td><td>live-camera stop: build the circuit up one part at a time, then live; Shift skips the build-up</td></tr>
+<tr><td>D</td><td>live-camera stop: marker tracking readout (found per second, ms per try)</td></tr>
+<tr><td>O / S / E</td><td>live-camera stop: show-hide the circuit panel / start the demo Claude session in iTerm / clear the live question</td></tr>
+<tr><td>L / K / Shift+L</td><td>live-camera stop: place part labels by clicking (in order) / show-hide labels / clear labels</td></tr>
+<tr><td>H or ?</td><td>this help</td></tr></table><p class="credits">Credits: walking figure and island look adapted from the Lemo-Opuscar style guide “Low-poly Isometric Island” (Lemomo / LemoLab, CC BY-NC 4.0); 3D with three.js (MIT); marker tracking with js-aruco2; Van Neistat video embedded from YouTube.</p></div>
+<script src="vendor/js-aruco2/cv.js"></script>
+<script src="vendor/js-aruco2/aruco.js"></script>
+<script src="stations.js"></script>
+<script type="module" src="main.js?v=hosted-1"></script>
+</body></html>
