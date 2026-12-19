@@ -124,7 +124,7 @@ window.STATIONS = [
    {
     "kicker": "The heroes · the voice",
     "title": "The beeper, and its three helpers",
-    "html": "<figure class=\"shot\"><span>Photo to take</span>Beeper, transistor, 1 kΩ resistor and diode on paper, with a coin</figure><div class=\"steps\"><div><b>Beeper</b> A small coil that draws up to 35 mA, so it doesn't hang straight off a pin.</div><div><b>Transistor</b> A switch the pin can flip: a small current through 1 kΩ into it lets the bigger current flow.</div><div><b>Diode</b> When the coil switches off it kicks back. The 1N4148 soaks that up.</div></div>"
+    "html": "<div class=\"steps\"><div><b>Beeper</b> A small coil that draws up to 35 mA, so it doesn't hang straight off a pin.</div><div><b>Transistor</b> A switch the pin can flip: a small current through 1 kΩ into it lets the bigger current flow.</div><div><b>Diode</b> When the coil switches off it kicks back. The 1N4148 soaks that up.</div></div>"
    },
    null
   ]
