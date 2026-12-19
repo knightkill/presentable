@@ -338,25 +338,14 @@ window.STATIONS = [
   "notes": "Speaker (29:55, ~45 s): 45 seconds, one breath per stop. Sources (build sessions): Xteink X4 e-reader on CrossPoint firmware, books sent from the Mac over Wi-Fi, 8 Aug (and in Nov a private book catalogue on an Arduino UNO Q); CCTV \"it worked, cameras are showing\" 18 Sep; scanner 22–24 Sep; Pi music player 5–7 Oct; pocket printer 23 Oct; Diwali booth light, \"I am soldering first time\" 2 Nov; kitchen scale \"calibrated, it reads 135 g\" 22 Nov; Ping from 1 Dec. Why each one, in the user's own words (Claude Code sessions): e-reader \"I want to pickup reading\" (15 Nov); CCTV, wanted the Dahua stream on the Mac instead of the phone app (18 Sep); scanner, bills, cards, menus scanned straight to the computer \"to crunch that data properly\" (20 Sep); music player \"I want to be able to control speaker remotely\" (4 Oct); printer \"we wanted to print sticker to be sticked to empty id card\", for GDG Baroda attendees and organisers (23 Oct); Diwali light \"something that facinates customer\", a photobooth light that turns on when someone stands there (28 Oct); scale, no stated why; nearest \"so that I can even test run stock\" (23 Nov); Ping began as a chai counter (1 Dec). Photos (assets/photos, from Google Photos): e-reader crash 15 Nov, CCTV monitor 27 Aug (screen blurred), printer stickers 24 Oct, Diwali LED driver 2 Nov, scale opened 22 Nov, Ping perfboard 15 Dec. No photos exist for the scanner or the music player."
  },
  {
-  "landmark": "printer",
-  "kind": "card",
-  "kicker": "Talking to hardware · 1",
-  "title": "Two gadgets that failed silently",
-  "html": "<div class=\"cols\"><div class=\"mini\"><h3>Pocket printer, Oct</h3><img class=\"ph\" src=\"assets/photos/printer.jpg\" alt=\"\"><p class=\"why\"><b>Why:</b> ID-card stickers for a GDG Baroda event.</p><p>Sent a QR code the standard way. No error. <b>\"nothing printed\"</b>. A second way. No error. <b>\"still nothing printed\"</b>.</p><p><b>Found:</b> it only understands pictures. Sent as an image: <b>\"Yes, it did come out.\"</b></p></div><div class=\"mini\"><h3>E-reader, Nov</h3><img class=\"ph\" src=\"assets/photos/ereader-crash.jpg\" alt=\"\" style=\"object-position:50% 22%\"><p class=\"why\"><b>Why:</b> “I want to pickup reading.”</p><p>My own bookshelf for an Xteink X4, served from a small Arduino board. Then: <b>\"no buttons are workin\"</b>.</p><p><b>Found:</b> plugged it into the Mac and read its log like a server log. New firmware, then 30 minutes of log: no crashes.</p></div></div><p class=\"take\"><b>No error is not the same as it worked.</b> Read the device's own log.</p>",
-  "side": "left",
-  "act": 5,
-  "id": 12,
-  "notes": "Speaker (30:40, ~70 s): 60–75 seconds for both. Printer: 23 Oct, quotes verbatim; it became a reusable label/QR tool. E-reader: 15 Nov, Xteink X4 on CrossPoint firmware, books from an OPDS catalogue on an Arduino UNO Q (\"hardip-link\") behind Cloudflare; buttons froze, the USB serial log was read on the Mac (the assistant first suspected a boot loop, then corrected itself: the log didn't show one); after the 2.0.0 update a 30-minute serial recording had 632 lines and no crashes. Photos: the printed ID-card sticker (24 Oct) and the X4 showing \"System Crash\" (15 Nov, the day the buttons froze)."
- },
- {
   "landmark": "home",
   "kind": "card",
-  "kicker": "Talking to hardware · 2",
+  "kicker": "Talking to hardware",
   "title": "Code that talks to devices",
-  "html": "<div class=\"cols3\"><div class=\"mini\"><img class=\"ph3\" src=\"assets/photos/cctv.jpg\" alt=\"\"><h3>CCTV, Sep</h3><p>The cameras on my Mac, not only in the phone app.</p></div><div class=\"mini\"><div class=\"ph3 none\"></div><h3>Scanner, Sep</h3><p>Bills and menus straight into the computer.</p></div><div class=\"mini\"><div class=\"ph3 none\"></div><h3>Music player, Oct</h3><p>Control the speaker from anywhere.</p></div></div><p class=\"take\">Each one: an itch, then code that talked to a device I already had.</p>",
+  "html": "<div class=\"cols\"><img class=\"ph2\" src=\"assets/photos/cctv.jpg\" alt=\"\"><img class=\"ph2\" src=\"assets/photos/printer.jpg\" alt=\"\" style=\"object-position:50% 45%\"></div><div class=\"steps\"><div><b>E-reader · Aug</b> My own books on an Xteink X4, sent from the Mac over Wi-Fi.</div><div><b>CCTV · Sep</b> The cameras on my Mac, not only in the phone app.</div><div><b>Scanner · Sep</b> Bills and menus straight into the computer.</div><div><b>Music player · Oct</b> Control the speaker from anywhere.</div><div><b>Pocket printer · Oct</b> ID-card stickers for a GDG Baroda event.</div></div><p class=\"take\">Each one: an itch, then code that talked to a device I already had.</p>",
   "side": "left",
   "id": 110,
-  "notes": "Speaker (31:50, ~45 s): CCTV 18 Sep (\"it worked, cameras are showing\"; wanted the Dahua stream on the Mac instead of the DMSS phone app); scanner 20–24 Sep (\"I am planning for a feature where we can scan…\"); Pi music player 4–7 Oct (\"I want to be able to control speaker remotely\"). Photo: CCTV monitor 27 Aug, screen blurred. No photos exist for the scanner or the music player.",
+  "notes": "Speaker (30:40, ~60 s): one line each, no war stories (19 Dec: the two \"failed silently\" stories were cut). E-reader: Xteink X4 on CrossPoint firmware, books sent from the Mac over Wi-Fi, 8 Aug; \"I want to pickup reading\" (15 Nov). CCTV 18 Sep (\"it worked, cameras are showing\"; wanted the Dahua stream on the Mac instead of the DMSS phone app). Scanner 20–24 Sep (\"I am planning for a feature where we can scan…\"). Pi music player 4–7 Oct (\"I want to be able to control speaker remotely\"). Pocket printer 23 Oct, ID-card stickers for GDG Baroda attendees and organisers. Photos: CCTV monitor 27 Aug (screen blurred), the printed ID-card sticker 24 Oct. No photos for the e-reader (the only one shows its crash screen), scanner or music player.",
   "wide": true,
   "act": 5
  },
@@ -412,7 +401,7 @@ window.STATIONS = [
   "html": "<div class=\"cols\"><div class=\"mini\"><h3>3D printing</h3><p>Ping and the kitchen scale deserve a proper body. Product design, not just a bare board.</p></div><div class=\"mini\"><h3>Carpentry</h3><p>The stand, the shelf, the box a gadget lives in. Measure twice, cut once: Verify before Try, in wood.</p></div><div class=\"mini\"><h3>Sewing</h3><p>Soft things: a pouch for Ping, a strap, something you wear. Electronics that go where you go.</p></div><div class=\"mini\"><h3>CNC & laser engraving</h3><p>Exact panels, cut-outs and labels, and making ten instead of one.</p></div></div><p class=\"take\">A working circuit is half a gadget. These are the other half. Same method: <b>Ask AI. Verify. Try.</b></p>",
   "side": "left",
   "id": 114,
-  "notes": "Speaker (36:40, ~60 s): the speaker's list, 19 Dec: 3D printing, carpentry, sewing, CNC & laser engraving (18 Dec: 3D printing for product design, and sewing \"and stuff like that\"). The one-line reasons were drafted with Claude on 19 Dec from the talk's own story (Ping, the kitchen scale); say them in your own words. The Van Neistat credit is on the next stop (34).",
+  "notes": "Speaker (36:40, ~60 s): the speaker's list, 19 Dec: 3D printing, carpentry, sewing, CNC & laser engraving (18 Dec: 3D printing for product design, and sewing \"and stuff like that\"). The one-line reasons were drafted with Claude on 19 Dec from the talk's own story (Ping, the kitchen scale); say them in your own words. The Van Neistat credit is on the next stop (33).",
   "act": 6
  },
  {
