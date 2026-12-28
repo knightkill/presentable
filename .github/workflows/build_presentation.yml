@@ -70,6 +70,13 @@ jobs:
               echo "<li style='margin: 10px;'><a href=\"$filename\" style='text-decoration: none; color: #148ec8;'>$(basename "$filename" .html)</a></li>" >> html/index.html
             fi
           done
+          # Static decks that live in their own folder (html/<name>/index.html)
+          for dir in html/*/; do
+            name=$(basename "$dir")
+            if [ "$name" != "assets" ] && [ -f "${dir}index.html" ]; then
+              echo "<li style='margin: 10px;'><a href=\"$name/\" style='text-decoration: none; color: #148ec8;'>$name</a></li>" >> html/index.html
+            fi
+          done
           echo "</ul></body></html>" >> html/index.html
 
       - name: Setup Pages
